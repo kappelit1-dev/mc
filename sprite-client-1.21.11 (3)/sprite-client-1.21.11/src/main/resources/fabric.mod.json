@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "spriteclient",
+  "version": "${version}",
+  "name": "Sprite Client",
+  "description": "A sleek black & white utility client for singleplayer.",
+  "authors": ["Kappe"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["net.spriteclient.SpriteClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
